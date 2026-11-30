@@ -23,6 +23,9 @@ Databricks, PySpark, SQL, Delta Lake, Amazon S3,Medallion architecture, Spark, D
 
 <img width="539" height="312" alt="Dashboard" src="https://github.com/user-attachments/assets/7e6d0f65-2b80-4272-b05f-0ac6e344bfc9" />
 
+## Author
+Parami Aloka | [LinkedIn](https://www.linkedin.com/in/parami-aloka-b7839526a)
+
   
     
 
